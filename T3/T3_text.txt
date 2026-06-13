@@ -1,0 +1,355 @@
+18/05/2026
+===>T3 
+reactjs is a library
+spa =>means single page web app 
+ReactJS is popular because of spa
+unit 7 ,unit 8
+unit 7 ReactJS
+
+
+create a react app using app
+create a folder named fsd 
+->cd fsd
+->npm config set proxy http://192.168.10.251:808
+-> npm create vite@latest
+->enter project name:enter name off app
+->select framwork:react
+->select variant:javascript
+->vite asks to start:yes
+->cd name of app(myapp)
+->npm install 
+->npm run dev
+
+
+
+----------------react component---------------
+method 2
+src/demo.jsx
+function demo(){
+    return(<h1>hello from demo</h1>)
+}
+export defualt demo
+
+
+------------jsx (javascript xml)------------------
+--rules
+in mcq
+
+1.return single root element
+<div>
+    <h1>hello</h1>
+    <p>react</p>
+    </div>
+2.close all tage
+<>
+ <img src="favicon.vsg"/>
+    </>
+3.use camelcase Attributes 
+classsName,backgrondcolor,onclick
+4.javascript expression
+const name="React"
+<>
+    <h1>{name}</h1>
+5.style
+<>
+<h1 style={{ color: 'red', fontSize: '20px' }}>
+hello with style</h1>
+</>
+6.comments
+{/*jsx comment*/}
+18/05/2026
+---------------react Events---------------
+1.onsubmit
+APP.jsx
+    
+import Form from "./Form.jsx"
+export default function App() {
+  return (
+    <>
+      <Form/>
+    </>
+  )
+}
+
+Form.jsx
+    function Form(){
+    function handleSubmit(e){
+        e.preventDefault()
+
+        alert("Form submitted")
+    }
+        return (<form onSubmit={handleSubmit}>
+            <input type="text" />
+            <input type="submit" />
+            </form>)
+}
+export default Form
+
+
+2.onclick
+
+
+import C1 from "./abc.jsx"
+export default function App() {
+  return (
+    <>
+      <C1/>
+    </>
+  )
+}
+3.ondoubleclick
+
+4.onchange
+import Change from "./Change.jsx"
+export default function App() {
+  return (
+    <>
+      <Change/>
+    </>
+  )
+}
+
+
+-----------------PROPS(PROPERTIES)-----------------
+Syntax
+passing PROPERTIES
+<componentname propertyname="value1>
+<"  "=>
+
+READNING PROPS
+FUNCTION componentname(props){
+    return(<h1>{props.propertyname}</h1>)
+}
+exprot defualt componentname
+
+
+example>
+    write a program using react js in which you have to print names of student and university which are paasses as props using jeson 
+    Pr3.jsx,Pr4.jsx
+    app.jsx
+    
+import Pr3 from "./Pr3.jsx"
+export default function App() {
+  return (
+    <>
+      <Pr3
+      />
+    </>
+  )
+}
+22/05/2026
+
+---------------------jsx expression------------------
+rule.jsx
+app.jsx
+import Rule from "./Rule.jsx"
+export default function App() {
+  return (
+    <>
+      <Rule/>
+    </>
+  )
+}
+------------------map----------------------
+map1.jsx
+appjsx
+---------------Filter----------------------
+fil.jsx
+===>Task 1
+Create react app to pass product image, 
+name and price as properties from one component to another component.
+ Add an array of objects with pic,
+  name and price properties of 2 products. Display Image name and price of the products in browser using map method. (props+ map)
+file p.jsx,p1.jsx in app.jsx write p.jsx
+
+---------------React Routing------------------
+one question in exam 
+
+set proxy 
+install react-router-dom 
+
+                browser
+                   |
+          --------------------         
+          |                  |
+         navbar            Routes
+                              |
+                              |__Routes
+                              |__Routes          
+
+task 2
+                app.jsx
+                  |
+                  |
+                MY.jsx
+                  |
+|             |        |         |
+Home.jsx    Shop     Contact   Nopage  
+
+
+task 3 
+it covers all the topics of chapter 7
+this type example come in exam 
+Create a React app to perform the following tasks using functional components. Implement the following components in your React application:
+•	Main.js to set up the router and define the routes.
+•	Home.js for the Home page.
+•	Product.js for the Product page.
+1.	Create a React Router:
+o	Include two routes: Home and Product. Implement navigation between these routes.
+2.	Create the following routes and components:
+o	When a user clicks on the Home page link, it should navigate to the Home page and display "Welcome to LJU" within an <h1> heading with blue color.
+ Also, include link to product page.
+o	A Product page that displays three products' information (name, price, and image) using props.
+ When a user clicks on the Product page link, it should navigate to the Product page and display three products' information name, 
+ price and product image using props.
+
+ src/
+├── Task_T3_Main.js
+├── Task_T3_Home.jsx
+└── Task_T3_Product.jsx
+├── Task_T3_NoPage.jsx
+└── App.jsx
+
+
+
+Unit_8
+
+------------------hooks------------------------
+1. useState
+  import {hooks} from 'react
+  syntax of useState hook
+  const[currentstate,function to updatethe state]=useState(intialstate)
+ imp useState hook 
+to build 
+useState task 
+us1,us2,us3(change a img)
+
+task 1 in us1
+Task1:
+Create a program to build React app having buttons to increment and decrement the number by clicking that respective button.
+ Also, increment of the number should be performed only if number is less than 10 and decrement of the number should be performed 
+ if number is greater than 0.
+
+Task2: us4,
+Write a program having a button “show”. By clicking a button, it will display text and button text will be changed as “Hide”.
+By clicking Hide button, the text will be disappeared and button text will become “show” again.
+
+us4,
+Task3: in us5
+Write a program to build React app to perform the tasks as asked below. 
+•	• Add three buttons “Change Text”, “Change Color”, “Hide/Show”. 
+•	• Add heading “LJ University” in red color(initial) and also add “React Js Hooks” text in h2 tag. 
+•	• By clicking on “Change text” button text should be changed to “Welcome students” and vice versa. 
+•	• By clicking on “Change Color” button change color of text to “blue” and vice versa. This color change should be performed while double clicking on the button. 
+•	• Initially button text should be “Hide”. While clicking on it the button text should be changed to “Show” and text “React Js Hooks” will not be shown
+us5
+
+Task4 in us6:
+Create a React component that randomly displays one image from a set of predefined images and changes the image when a button is clicked
+
+
+imp ->from 
+-----------dropdown------------------
+React From
+Dropdown.jsx
+
+
+Task5: Form1.jsx
+Create react app which contains form with following fields.
+•	First Name(Input type text)
+•	Email(Input type email)
+•	Password(Input type password)
+•	Confirm Password(Input type password)
+•	Message (Textarea)
+•	Gender(Radio Button)
+•	City (Dropdown)
+Display submitted values in alert box. (Using useState Hook)
+
+
+Task6:
+Create react app which contains form with fields Name, Email Id, Password and Confirm Password and submit button
+ function handleSubmit(e){
+        e.preventDefault()
+        alert("your form has been submitted .\n Name:"+FormData.fname+"\n Email:"+FormData.eid+"\n City :"+FormData.city+"gender:"+FormData.gen)
+
+        if(FormData.pass!==FormData.cpass)
+        {
+            alert("password & confirm password must be same ")
+        }
+        else if(FormData.pass.length<=8)   
+        {
+            alert("password length must be greater than 8 ")
+        }
+        else{
+            alert("welcome "+FormData.fname+"\n your email id is :"+FormData.eid)
+        }
+
+    }
+
+
+----------------hooks--------------------
+ --------imp for exam 5 marks 
+createContext(),useContext()
+create a reactjs program to parform the task as ask below 1.create 1 parant file pc.jsx and other 2 component file c1 and c2 pass fnam and lname from 
+pc.jsx and display welcome with the fname and lname on the browser
+
+PC.jsx,c1.jsx,c2.jsx
+
+for 2 values sum ,sub
+
+    return(<>
+    <Fname.Provider value={20}>
+    <Lname.Provider value={20}>
+        <C1/>
+    </Lname.Provider>
+    </Fname.Provider> 
+    </>)
+    function C2(){
+const fn=useContext(Fname)
+const ln=useContext(Lname)
+const sum=fn+ln
+return(<h1>welcome {sum}</h1>)
+}
+
+to pass data between component comp1.jsx create a comptext for css stayling to comp2.jsx 
+comp2.jsx create a context for string having value for studdnt and provides 
+comp3.jsx consums both the context and display a msg with provided bgcolor ,font color ,and font size on provided string 
+comp1.jsx,comp2.jsx,comp3.jsx
+
+write react js scriptto create a digital clock 
+UE2.jsx
+
+
+
+----axios------------
+in mcq 
+no more chance in writen code
+Axios is a popular open-source JavaScript library 
+
+syntax
+axios
+    .get(url) this url for api
+    .then((response)=>)
+    .catch((err)=>)
+
+
+Ax.jsx
+question:-when the click button then change image 
+Ax1.jsx
+
+for exam
+
+imp topics
+
+2 chapters 
+chapter 7 10 to 11 
+chapter 12 to 13
+mcq from both chapter 
+15 marks code topics 
+
+1 useState with for or only useState
+2 useContext 
+3 createContext 
+4 Routing
+
+how to

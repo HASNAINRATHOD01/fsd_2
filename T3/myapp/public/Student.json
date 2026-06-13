@@ -1,0 +1,14 @@
+[{
+    "id":1,
+    "name": "abc",
+    "course":"B.Tech"},
+    {
+        "id":2,
+        "name": "pqr",
+        "course":"M.Tech"}
+    ,
+    {
+        "id":3,
+        "name": "xyz",
+        "course":"PHD"}
+    ]

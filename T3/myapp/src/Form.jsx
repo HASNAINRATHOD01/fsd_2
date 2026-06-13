@@ -1,4 +1,4 @@
-function Form(){
+export default function Form(){
     function handleSubmit(e){
         e.preventDefault()
 
@@ -9,4 +9,3 @@ function Form(){
             <input type="submit" />
             </form>)
 }
-export default Form
